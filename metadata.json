@@ -1,0 +1,8 @@
+{
+  "name": "Moneybag",
+  "description": "Track lending, borrowing, and multi-person shared expenses across friend circles with Min-Cash-Flow debt simplification, offline background sync, and real-time payment alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
